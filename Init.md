@@ -31,7 +31,7 @@ Ready to optimize your Flutter project? Here’s how:
    flutter_unused_packages --fix
    ```
 
-Explore the [README](../README.md) for detailed steps.
+Explore the [README](https://github.com/ErikMendesRc/flutter_unused_packages/blob/master/README.md) for detailed steps.
 
 ---
 
